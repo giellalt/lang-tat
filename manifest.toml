@@ -20,6 +20,9 @@ legacy_product_codes = [
     { value = "2E9F6AAD-163D-492B-93A8-CDE0A1E04712", kind = "nsis" }
 ]
 
+[package]
+license = "LGPL-3.0-only"
+
 [package.speller]
 name = "Tatar"
 version = "0.1.1"
